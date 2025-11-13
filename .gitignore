@@ -1,0 +1,7 @@
+# 浏览器用户数据目录
+proxy-user-data/
+
+# 临时文件
+*.tmp
+*.log
+
